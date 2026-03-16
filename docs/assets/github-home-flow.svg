@@ -1,0 +1,33 @@
+﻿<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Xianyu Buyer CLI Overview</title>
+  <desc id="desc">Three-step overview of natural language search, ranked recommendations, and low-risk notifications.</desc>
+  <rect width="1200" height="560" rx="28" fill="#F7F4EC"/>
+  <rect x="24" y="24" width="1152" height="512" rx="24" fill="#FFFDF8" stroke="#DCCFB5" stroke-width="2"/>
+  <text x="72" y="98" fill="#1F2937" font-size="40" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Find, assess, and track second-hand phone listings</text>
+  <text x="72" y="136" fill="#5B6472" font-size="20" font-family="Segoe UI, Arial, sans-serif">Local-first workflow for Xianyu buyers who want quick suggestions without committing to risky automation.</text>
+  <rect x="72" y="184" width="320" height="256" rx="24" fill="#E9F1FF" stroke="#A8C3F0" stroke-width="2"/>
+  <text x="104" y="230" fill="#173A6A" font-size="28" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1. Ask naturally</text>
+  <text x="104" y="274" fill="#274C77" font-size="19" font-family="Consolas, monospace">want &quot;I want a phone&quot;</text>
+  <text x="104" y="308" fill="#274C77" font-size="19" font-family="Consolas, monospace">want continue &quot;budget 4500&quot;</text>
+  <text x="104" y="350" fill="#365E8B" font-size="18" font-family="Segoe UI, Arial, sans-serif">The CLI suggests missing budget,</text>
+  <text x="104" y="378" fill="#365E8B" font-size="18" font-family="Segoe UI, Arial, sans-serif">capacity, version, and tradeoffs.</text>
+  <rect x="440" y="184" width="320" height="256" rx="24" fill="#EEF7EE" stroke="#A7D2B2" stroke-width="2"/>
+  <text x="472" y="230" fill="#1F5A2F" font-size="28" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2. Rank listings</text>
+  <text x="472" y="274" fill="#2E6B3F" font-size="19" font-family="Consolas, monospace">find &quot;iPhone 15&quot;</text>
+  <text x="472" y="308" fill="#2E6B3F" font-size="19" font-family="Consolas, monospace">cheap &quot;iPhone 15&quot;</text>
+  <text x="472" y="342" fill="#2E6B3F" font-size="19" font-family="Consolas, monospace">latest &quot;iPhone 15&quot;</text>
+  <text x="472" y="384" fill="#3A724A" font-size="18" font-family="Segoe UI, Arial, sans-serif">Trust-first, value-first, and</text>
+  <text x="472" y="412" fill="#3A724A" font-size="18" font-family="Segoe UI, Arial, sans-serif">freshness-first routes.</text>
+  <rect x="808" y="184" width="320" height="256" rx="24" fill="#FFF2E8" stroke="#E8BE99" stroke-width="2"/>
+  <text x="840" y="230" fill="#8A4411" font-size="28" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3. Track later</text>
+  <text x="840" y="274" fill="#9A5420" font-size="19" font-family="Consolas, monospace">want subscribe &quot;...&quot;</text>
+  <text x="840" y="308" fill="#9A5420" font-size="19" font-family="Consolas, monospace">watch poll --id 1</text>
+  <text x="840" y="342" fill="#9A5420" font-size="19" font-family="Consolas, monospace">notify summary --unread</text>
+  <text x="840" y="384" fill="#A6642C" font-size="18" font-family="Segoe UI, Arial, sans-serif">Low-risk local reminders when</text>
+  <text x="840" y="412" fill="#A6642C" font-size="18" font-family="Segoe UI, Arial, sans-serif">matching stock finally appears.</text>
+  <path d="M392 312H432" stroke="#9AA7B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M760 312H800" stroke="#9AA7B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M420 300L438 312L420 324" stroke="#9AA7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M788 300L806 312L788 324" stroke="#9AA7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="492" fill="#6B7280" font-size="16" font-family="Segoe UI, Arial, sans-serif">Recommended default: safe profile + sample/manual data sources.</text>
+</svg>

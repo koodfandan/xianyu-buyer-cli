@@ -1,5 +1,9 @@
 ﻿# Xianyu Buyer CLI
 
+[![CI](https://img.shields.io/github/actions/workflow/status/koodfandan/xianyu-buyer-cli/ci.yml?branch=main&label=CI)](https://github.com/koodfandan/xianyu-buyer-cli/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/github/v/tag/koodfandan/xianyu-buyer-cli?label=version)](https://github.com/koodfandan/xianyu-buyer-cli/tags)
+[![License](https://img.shields.io/github/license/koodfandan/xianyu-buyer-cli)](https://github.com/koodfandan/xianyu-buyer-cli/blob/main/LICENSE)
+
 Windows-first CLI for second-hand phone buyers on Xianyu.
 
 It helps you:
@@ -10,6 +14,64 @@ It helps you:
 - subscribe to out-of-stock needs
 - poll for new matching listings
 - review notifications before contacting a seller
+
+![Xianyu Buyer CLI Overview](docs/assets/github-home-flow.svg)
+
+## Why This Project
+
+- Start with a vague request such as `我想买一台手机`.
+- Turn that into concrete filters, presets, and ranked routes.
+- Keep a low-risk local workflow instead of jumping straight into aggressive live automation.
+- Re-check the market later and surface new matching listings through local notifications.
+
+## Quick Demo
+
+```powershell
+npm install
+npm.cmd run start -- init
+npm.cmd run start -- want "我想买一台自用的 iPhone 15"
+npm.cmd run start -- want continue "预算 4500 128G 国行 电池 90+"
+npm.cmd run start -- find "iPhone 15" --preset self-use
+npm.cmd run start -- want subscribe "iPhone 15 预算 4500 128G 国行 电池 90+"
+npm.cmd run start -- watch poll --id 1
+npm.cmd run start -- notify summary --unread
+```
+
+## Core Flows
+
+### 1. Natural-language buying
+
+Use `want` when you are not ready to write exact filters yet.
+
+```powershell
+npm.cmd run start -- want "我想买一台手机"
+npm.cmd run start -- want continue "预算 4500 128G 国行"
+```
+
+### 2. Ranked search
+
+Use the route that matches your priority:
+
+- `find`: trust first
+- `cheap`: value first
+- `latest`: freshness first
+
+```powershell
+npm.cmd run start -- find "iPhone 15" --preset self-use
+npm.cmd run start -- cheap "iPhone 15" --preset deal-hunt
+npm.cmd run start -- latest "iPhone 15" --preset just-listed
+```
+
+### 3. Reminder flow
+
+Use this when nothing suitable is available yet.
+
+```powershell
+npm.cmd run start -- want subscribe "iPhone 15 预算 4500 128G 国行 电池 90+"
+npm.cmd run start -- watch poll --id 1
+npm.cmd run start -- notify list --unread --top 3
+npm.cmd run start -- notify show 1
+```
 
 ## Status
 
@@ -35,6 +97,7 @@ Experimental paths:
 ## Install
 
 ```powershell
+npm install
 npm.cmd run start -- init
 ```
 
