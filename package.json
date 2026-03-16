@@ -1,0 +1,30 @@
+{
+  "name": "xianyu-buyer-cli",
+  "version": "0.1.0",
+  "description": "Xianyu buyer CLI for finding, assessing, and tracking second-hand phone listings.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "xianyu",
+    "cli",
+    "second-hand",
+    "buyer",
+    "phone",
+    "watchlist",
+    "alerts"
+  ],
+  "bin": {
+    "xianyu": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "demo:search": "node ./src/cli.js search \"iPhone 15\" --phone",
+    "demo:pick": "node ./src/cli.js pick \"iPhone 15\" --budget 4500 --phone",
+    "demo:assess": "node ./src/cli.js assess ip15-128-black-a --phone",
+    "test": "node --test --test-concurrency=1 --test-isolation=none"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

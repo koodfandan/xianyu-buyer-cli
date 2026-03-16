@@ -1,0 +1,13 @@
+.xianyu-cli/
+node_modules/
+dist/
+.tmp-test-workspaces/
+.tmp-pick-output.txt
+tmp_apply_patch_test.txt
+coverage/
+npm-debug.log*
+.claude/
+README.txt
+app.js
+index.html
+styles.css

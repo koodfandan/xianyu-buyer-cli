@@ -1,0 +1,25 @@
+[
+  {
+    "itemId": "your-item-id",
+    "url": "https://xianyu.example/items/your-item-id",
+    "title": "iPhone 15 128G 黑色 国行",
+    "price": 4599,
+    "description": "请按 sample-items.json 的字段结构填充。",
+    "publishTime": "2026-03-15T10:00:00.000Z",
+    "sellerName": "your-seller",
+    "imageCount": 5,
+    "sourceType": "manual",
+    "normalizedFields": {
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "capacity": "128G",
+      "color": "黑色",
+      "version": "国行",
+      "batteryHealth": 92,
+      "repairHistory": "none",
+      "screenCondition": "良好",
+      "accessories": "full",
+      "faceToFaceCheck": true
+    }
+  }
+]

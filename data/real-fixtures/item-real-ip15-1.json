@@ -1,0 +1,24 @@
+{
+  "item": {
+    "itemId": "real-ip15-1",
+    "url": "https://xianyu.example/items/real-ip15-1",
+    "title": "iPhone 15 128G 黑色 国行 电池92",
+    "price": 4520,
+    "description": "fixture real item detail",
+    "publishTime": "2026-03-15T09:00:00.000Z",
+    "sellerName": "fixture-seller-a",
+    "imageCount": 6,
+    "normalizedFields": {
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "capacity": "128G",
+      "color": "黑色",
+      "version": "国行",
+      "batteryHealth": 92,
+      "repairHistory": "none",
+      "screenCondition": "良好",
+      "accessories": "full",
+      "faceToFaceCheck": true
+    }
+  }
+}

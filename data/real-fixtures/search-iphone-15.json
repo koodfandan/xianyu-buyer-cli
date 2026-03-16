@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "itemId": "real-ip15-1",
+      "url": "https://xianyu.example/items/real-ip15-1",
+      "title": "iPhone 15 128G 黑色 国行 电池92",
+      "price": 4520,
+      "description": "fixture real search item one",
+      "publishTime": "2026-03-15T09:00:00.000Z",
+      "sellerName": "fixture-seller-a",
+      "imageCount": 6,
+      "normalizedFields": {
+        "brand": "Apple",
+        "model": "iPhone 15",
+        "capacity": "128G",
+        "color": "黑色",
+        "version": "国行",
+        "batteryHealth": 92,
+        "repairHistory": "none",
+        "screenCondition": "良好",
+        "accessories": "full",
+        "faceToFaceCheck": true
+      }
+    },
+    {
+      "itemId": "real-ip15-2",
+      "url": "https://xianyu.example/items/real-ip15-2",
+      "title": "iPhone 15 128G 蓝色 电池未知",
+      "price": 4199,
+      "description": "fixture real search item two",
+      "publishTime": "2026-03-15T08:30:00.000Z",
+      "sellerName": "fixture-seller-b",
+      "imageCount": 2,
+      "normalizedFields": {
+        "brand": "Apple",
+        "model": "iPhone 15",
+        "capacity": "128G",
+        "color": "蓝色",
+        "version": "unknown",
+        "batteryHealth": "unknown",
+        "repairHistory": "unknown",
+        "screenCondition": "unknown",
+        "accessories": "unknown",
+        "faceToFaceCheck": false
+      }
+    }
+  ]
+}
