@@ -2,9 +2,17 @@
   "name": "xianyu-buyer-cli",
   "version": "0.1.0",
   "description": "Xianyu buyer CLI for finding, assessing, and tracking second-hand phone listings.",
-  "private": true,
+  "private": false,
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koodfandan/xianyu-buyer-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/koodfandan/xianyu-buyer-cli/issues"
+  },
+  "homepage": "https://github.com/koodfandan/xianyu-buyer-cli#readme",
   "keywords": [
     "xianyu",
     "cli",
