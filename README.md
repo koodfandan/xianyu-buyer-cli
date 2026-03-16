@@ -179,6 +179,15 @@ Runtime files are stored in `.xianyu-cli/` and are ignored by Git.
 npm.cmd test
 ```
 
+## GitHub Release
+
+After authenticating `gh`, you can finalize the public GitHub presentation with:
+
+```powershell
+gh auth login
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\finalize-github-release.ps1
+```
+
 ## Safety Notes
 
 - This repo is designed first as a local analysis tool.
