@@ -261,6 +261,16 @@ gh auth login
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\finalize-github-release.ps1
 ```
 
+## npm Publish Prep
+
+This repo is also prepared for npm packaging.
+
+```powershell
+npm.cmd run pack:dry-run
+```
+
+Publish notes are in [NPM_PUBLISHING.md](NPM_PUBLISHING.md).
+
 ## Safety Notes
 
 - This repo is designed first as a local analysis tool.

@@ -6,8 +6,10 @@ dist/
 tmp_apply_patch_test.txt
 coverage/
 npm-debug.log*
+.npm-cache*/
 .claude/
 README.txt
+docs/legacy-readme.txt
 app.js
 index.html
 styles.css

@@ -1,0 +1,6 @@
+README.txt
+src/**/*.fixed.js
+src/**/*.generated.js
+src/renderers/text.ascii.js
+src/renderers/text.latest.js
+src/renderers/text.next.js

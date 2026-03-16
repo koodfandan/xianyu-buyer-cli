@@ -13,6 +13,21 @@
     "url": "https://github.com/koodfandan/xianyu-buyer-cli/issues"
   },
   "homepage": "https://github.com/koodfandan/xianyu-buyer-cli#readme",
+  "files": [
+    "src/",
+    "!src/cli.generated.js",
+    "!src/**/*.fixed.js",
+    "!src/**/*.generated.js",
+    "!src/renderers/text.ascii.js",
+    "!src/renderers/text.latest.js",
+    "!src/renderers/text.next.js",
+    "!src/lib/presets.js",
+    "!src/services/watch-history.js",
+    "data/sample-items.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "keywords": [
     "xianyu",
     "cli",
@@ -30,9 +45,13 @@
     "demo:search": "node ./src/cli.js search \"iPhone 15\" --phone",
     "demo:pick": "node ./src/cli.js pick \"iPhone 15\" --budget 4500 --phone",
     "demo:assess": "node ./src/cli.js assess ip15-128-black-a --phone",
-    "test": "node --test --test-concurrency=1 --test-isolation=none"
+    "test": "node --test --test-concurrency=1 --test-isolation=none",
+    "pack:dry-run": "npm pack --dry-run --cache ./.npm-cache"
   },
   "engines": {
     "node": ">=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
