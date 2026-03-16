@@ -1,31 +1,44 @@
-# npm Publishing
+﻿# npm Publishing
 
 ## Current State
 
-This repository is prepared for npm packaging as a CLI project.
+This repository is prepared for npm packaging as a public CLI project.
 
-- package entry: `xianyu`
-- runtime files are whitelisted through `package.json -> files`
-- dry-run packaging can be checked without touching a global cache
+- official registry is pinned through `.npmrc`
+- package entry is `xianyu`
+- publishable files are whitelisted through `package.json -> files`
+- dry-run scripts exist for both `pack` and `publish`
 
-## Verify The Package
+## Verify Before Publish
 
 ```powershell
 npm.cmd test
+npm.cmd run npm:name:check
 npm.cmd run pack:dry-run
+npm.cmd run publish:dry-run
 ```
+
+What to expect:
+
+- `npm:name:check`
+  If the package does not exist yet, npm will return `404`, which is acceptable for a first publish.
+- `pack:dry-run`
+  Confirms the tarball contents.
+- `publish:dry-run`
+  Confirms that npm accepts the package metadata and publish configuration.
 
 ## Suggested Publish Flow
 
-Before publishing, verify that the package name is still available on npm.
-
-If the current name is already taken, rename the package in [package.json](D:\cursor\one\package.json) first.
-
-Then publish:
+1. Authenticate against the official npm registry:
 
 ```powershell
-npm.cmd login
-npm.cmd publish
+npm.cmd login --registry=https://registry.npmjs.org/
+```
+
+2. Publish the package:
+
+```powershell
+npm.cmd publish --registry=https://registry.npmjs.org/
 ```
 
 ## Suggested Install Flow
@@ -42,3 +55,8 @@ Or run it directly:
 ```powershell
 npx xianyu-buyer-cli want "我想买一台手机"
 ```
+
+## Notes
+
+- If the name `xianyu-buyer-cli` becomes unavailable before publish, rename the package in [package.json](D:\cursor\one\package.json) first.
+- Keep `publishConfig.access = public` for public npm distribution.

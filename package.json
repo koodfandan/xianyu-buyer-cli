@@ -38,7 +38,7 @@
     "alerts"
   ],
   "bin": {
-    "xianyu": "./src/cli.js"
+    "xianyu": "src/cli.js"
   },
   "scripts": {
     "start": "node ./src/cli.js",
@@ -46,7 +46,9 @@
     "demo:pick": "node ./src/cli.js pick \"iPhone 15\" --budget 4500 --phone",
     "demo:assess": "node ./src/cli.js assess ip15-128-black-a --phone",
     "test": "node --test --test-concurrency=1 --test-isolation=none",
-    "pack:dry-run": "npm pack --dry-run --cache ./.npm-cache"
+    "pack:dry-run": "npm pack --dry-run --cache ./.npm-cache",
+    "publish:dry-run": "npm publish --dry-run --registry=https://registry.npmjs.org/ --cache ./.npm-publish-cache",
+    "npm:name:check": "npm view xianyu-buyer-cli name version --registry=https://registry.npmjs.org/"
   },
   "engines": {
     "node": ">=24.0.0"
