@@ -1,0 +1,38 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Subscription and notification flow demo</title>
+  <desc id="desc">Terminal-style mockup showing the subscribe, poll, and notify flow.</desc>
+  <rect width="1200" height="760" rx="24" fill="#101418"/>
+  <rect x="28" y="28" width="1144" height="704" rx="20" fill="#0B0F14" stroke="#1F2937" stroke-width="2"/>
+  <circle cx="70" cy="68" r="10" fill="#F87171"/>
+  <circle cx="102" cy="68" r="10" fill="#FBBF24"/>
+  <circle cx="134" cy="68" r="10" fill="#34D399"/>
+  <text x="170" y="75" fill="#CBD5E1" font-size="22" font-family="Consolas, 'Courier New', monospace">Low-risk reminder flow</text>
+
+  <text x="60" y="128" fill="#93C5FD" font-size="22" font-family="Consolas, 'Courier New', monospace">PS&gt; npm.cmd run start -- want subscribe "iPhone 15 预算 4500 128G 国行 电池 90+"</text>
+  <text x="60" y="170" fill="#A7F3D0" font-size="22" font-family="Consolas, 'Courier New', monospace">PS&gt; npm.cmd run start -- watch poll --id 1</text>
+  <text x="60" y="212" fill="#FDE68A" font-size="22" font-family="Consolas, 'Courier New', monospace">PS&gt; npm.cmd run start -- notify summary --unread</text>
+
+  <rect x="60" y="258" width="500" height="366" rx="18" fill="#0F172A" stroke="#243041" stroke-width="2"/>
+  <text x="92" y="302" fill="#F8FAFC" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">提醒摘要</text>
+  <text x="92" y="346" fill="#E5E7EB" font-size="22" font-family="Segoe UI, Arial, sans-serif">- watch #1: iPhone 15 / 未读 2 条</text>
+  <text x="92" y="382" fill="#E5E7EB" font-size="22" font-family="Segoe UI, Arial, sans-serif">- 结论分布: 优先联系 1 / 继续观察 1</text>
+  <text x="92" y="418" fill="#E5E7EB" font-size="22" font-family="Segoe UI, Arial, sans-serif">- 最新命中: 新上架 + 价格偏低 + 信息较完整</text>
+
+  <rect x="92" y="456" width="436" height="132" rx="14" fill="#132238"/>
+  <text x="116" y="492" fill="#DBEAFE" font-size="21" font-family="Segoe UI, Arial, sans-serif" font-weight="700">#1 iPhone 15 128G 国行 黑色</text>
+  <text x="116" y="526" fill="#BFDBFE" font-size="20" font-family="Segoe UI, Arial, sans-serif">结论: 优先联系 | 价格: 4388 | 风险: 中</text>
+  <text x="116" y="560" fill="#BFDBFE" font-size="20" font-family="Segoe UI, Arial, sans-serif">触发: 刚上架 / 低于预算 / 支持当面验机</text>
+
+  <rect x="606" y="258" width="506" height="366" rx="18" fill="#1A1208" stroke="#3D2A16" stroke-width="2"/>
+  <text x="638" y="302" fill="#FFF7ED" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">为什么这条值得先看</text>
+  <text x="638" y="346" fill="#FDE68A" font-size="22" font-family="Segoe UI, Arial, sans-serif">- 上架时间新，竞争可能还不高</text>
+  <text x="638" y="382" fill="#FDE68A" font-size="22" font-family="Segoe UI, Arial, sans-serif">- 价格在你的目标区间内</text>
+  <text x="638" y="418" fill="#FDE68A" font-size="22" font-family="Segoe UI, Arial, sans-serif">- 关键信息披露完整度高于平均</text>
+
+  <text x="638" y="476" fill="#F8FAFC" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">下一步命令</text>
+  <text x="638" y="520" fill="#A7F3D0" font-size="21" font-family="Consolas, 'Courier New', monospace">notify show 1</text>
+  <text x="638" y="556" fill="#BFDBFE" font-size="21" font-family="Consolas, 'Courier New', monospace">assess &lt;itemId&gt;</text>
+  <text x="638" y="592" fill="#FBCFE8" font-size="21" font-family="Consolas, 'Courier New', monospace">save &lt;itemId&gt;</text>
+
+  <text x="60" y="678" fill="#94A3B8" font-size="18" font-family="Segoe UI, Arial, sans-serif">This workflow stays local-first: subscribe, poll, review, then decide whether to contact the seller.</text>
+</svg>

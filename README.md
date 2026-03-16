@@ -37,6 +37,16 @@ npm.cmd run start -- watch poll --id 1
 npm.cmd run start -- notify summary --unread
 ```
 
+## Demo Screens
+
+### Natural-language search
+
+![Natural-language buyer flow](docs/assets/github-demo-buying.svg)
+
+### Subscription and notifications
+
+![Subscription and notification flow](docs/assets/github-demo-notify.svg)
+
 ## Core Flows
 
 ### 1. Natural-language buying
